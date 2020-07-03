@@ -1,0 +1,1 @@
+![](https://www.estudopratico.com.br/wp-content/uploads/2015/08/banco-de-dados-1200x675.jpg)
